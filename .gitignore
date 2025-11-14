@@ -72,3 +72,10 @@ Plugins/*/Intermediate/*
 
 # Cache files for the editor to use
 DerivedDataCache/*
+VRGK2_5.3/.idea
+VRGK2_5.3/Intermediate
+VRGK2_5.3/Saved
+VRGK2_5.3/Platforms
+VRGK2_5.3/Binaries
+VRGK2_5.3/Package
+VRGK2_5.3/Build
